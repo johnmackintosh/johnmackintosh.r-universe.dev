@@ -30,5 +30,9 @@
     {
         "package": "metallicaRt",
         "url": "https://github.com/johnmackintosh/metallicart"
+    },
+    {
+        "package": "tidyscotcensus",
+        "url": "https://github.com/johnmackintosh/tidyscotcensus"
     }
 ]
